@@ -26,3 +26,10 @@ This project detects fraudulent credit card transactions using Machine Learning 
 ## 📁 Files
 - Fraud_Detection_Banking.ipynb
 - creditcard.csv
+## 📥 Dataset
+
+The dataset used in this project is from Kaggle:
+
+https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
+
+Download the dataset manually and place it in the project folder before running the notebook.
